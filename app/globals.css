@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+
+  body,
+  p,
+  li,
+  a {
+    @apply font-body;
+  }
+
+  .accent-text {
+    @apply font-accent italic;
+  }
+}
+
+@layer utilities {
+  .text-hero {
+    font-size: clamp(2.5rem, 5vw, 3.75rem);
+    @apply font-heading font-extrabold tracking-tight;
+    letter-spacing: -0.02em;
+  }
+
+  .text-page-hero {
+    font-size: clamp(2rem, 4vw, 3rem);
+    @apply font-heading font-extrabold tracking-tight;
+    letter-spacing: -0.02em;
+  }
+
+  .text-section {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    @apply font-heading font-bold tracking-tight;
+    letter-spacing: -0.01em;
+  }
+
+  .text-card-title {
+    font-size: 1.2rem;
+    @apply font-heading font-semibold tracking-normal;
+  }
+
+  .text-body-lg {
+    font-size: 1.1rem;
+    font-weight: 300;
+    line-height: 1.8;
+  }
+
+  .text-body-sm {
+    font-size: 0.875rem;
+    @apply font-body font-normal;
+  }
+
+  .text-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    @apply font-body uppercase;
+  }
+
+  .text-btn {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    @apply font-body uppercase;
+  }
+
+  .text-pull-quote {
+    font-size: 1.25rem;
+    font-weight: 600;
+    @apply font-accent italic;
+  }
+}
